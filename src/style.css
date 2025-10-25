@@ -1,0 +1,87 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background: #0a0a0f;
+}
+
+.webgl
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    outline: none;
+}
+
+
+.section
+{
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    font-family: 'Cabin', sans-serif;
+    color: #87CEEB;
+    text-transform: uppercase;
+    font-size: 7vmin;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+section:nth-child(odd)
+{
+    justify-content: flex-end;
+}
+
+/* Special styling for My Portfolio */
+h1:first-of-type {
+    font-size: 8vmin;
+    background: linear-gradient(45deg, #87CEEB, #4A90E2, #9370DB, #00CED1);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 3s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Glow effect for space theme */
+h1:hover, h2:hover {
+    text-shadow: 0 0 20px #87CEEB, 0 0 40px #4A90E2;
+    transition: text-shadow 0.3s ease;
+}
+
+/* Intro text styling */
+.intro-text {
+    font-size: 3vmin;
+    color: #87CEEB;
+    margin-top: 2vh;
+    opacity: 0.9;
+    font-weight: 300;
+    letter-spacing: 1px;
+    animation: fadeInUp 1.5s ease-out 0.5s both;
+}
+
+.intro-text:hover {
+    text-shadow: 0 0 15px #87CEEB, 0 0 30px #4A90E2;
+    transition: text-shadow 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 0.9;
+        transform: translateY(0);
+    }
+}
